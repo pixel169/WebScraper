@@ -26,8 +26,8 @@ An automated tool to download judgments from the Supreme Court of India website 
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd SCI
+git clone https://github.com/pixel169/WebScraper.git >
+cd law/SCI
 ```
 
 2. Install Python dependencies:
