@@ -1,0 +1,9 @@
+selenium==4.15.2
+requests==2.31.0
+Pillow==10.1.0
+pytesseract==0.3.10
+opencv-python==4.8.1.78
+numpy==1.26.4
+beautifulsoup4==4.12.2
+webdriver-manager==4.0.2
+easyocr==1.7.2

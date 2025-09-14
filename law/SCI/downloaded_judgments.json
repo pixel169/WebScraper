@@ -1,0 +1,100 @@
+{
+  "681b307193a2e0a8a313476765d46197": {
+    "sr_no": "6",
+    "case_details": "",
+    "honorable_justice": "MR.  N.V. ANJARIA",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2020/5836/5836_2020_17_1504_63951_Judgement_04-Sep-2025.pdf",
+    "judgment_id": "681b307193a2e0a8a313476765d46197",
+    "pdf_name": "_681b3071.pdf",
+    "download_date": "2025-09-14T15:19:11.593433"
+  },
+  "cff7abc969a6db065803982daac54ac1": {
+    "sr_no": "11",
+    "case_details": "",
+    "honorable_justice": "MR.  AHSANUDDIN AMANULLAH",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2025/14036/14036_2025_13_1501_63978_Judgement_08-Sep-2025.pdf",
+    "judgment_id": "cff7abc969a6db065803982daac54ac1",
+    "pdf_name": "_cff7abc9.pdf",
+    "download_date": "2025-09-14T15:19:46.914041"
+  },
+  "c2addc6fa6a1f999019728d35dc6e8e5": {
+    "sr_no": "16",
+    "case_details": "",
+    "honorable_justice": "MR.  R. MAHADEVAN",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2003/23647/23647_2003_8_1505_64231_Judgement_12-Sep-2025.pdf",
+    "judgment_id": "c2addc6fa6a1f999019728d35dc6e8e5",
+    "pdf_name": "_c2addc6f.pdf",
+    "download_date": "2025-09-14T15:20:42.903607"
+  },
+  "b8d730cfb2988fca9c2877bd86378815": {
+    "sr_no": "18",
+    "case_details": "",
+    "honorable_justice": "MR.  SANJAY KUMAR",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2025/25001/25001_2025_11_1501_64020_Judgement_11-Sep-2025.pdf",
+    "judgment_id": "b8d730cfb2988fca9c2877bd86378815",
+    "pdf_name": "_b8d730cf.pdf",
+    "download_date": "2025-09-14T15:20:47.495585"
+  },
+  "bdff5e82dc8a61c513201725dd8e4020": {
+    "sr_no": "23",
+    "case_details": "",
+    "honorable_justice": "MR.  SURYA KANT",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2019/27112/27112_2019_2_1504_64173_Judgement_09-Sep-2025.pdf",
+    "judgment_id": "bdff5e82dc8a61c513201725dd8e4020",
+    "pdf_name": "_bdff5e82.pdf",
+    "download_date": "2025-09-14T15:21:01.824516"
+  },
+  "1a1efd9327c36525229b2a73d127bfa9": {
+    "sr_no": "25",
+    "case_details": "",
+    "honorable_justice": "MR.  J.K. MAHESHWARI",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2023/28123/28123_2023_2_1503_64175_Judgement_09-Sep-2025.pdf",
+    "judgment_id": "1a1efd9327c36525229b2a73d127bfa9",
+    "pdf_name": "_1a1efd93.pdf",
+    "download_date": "2025-09-14T15:21:06.555264"
+  },
+  "14f91b665581b51f750d5425dee0ee06": {
+    "sr_no": "28",
+    "case_details": "",
+    "honorable_justice": "MR.  PANKAJ MITHAL",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2025/29049/29049_2025_11_1501_64161_Judgement_12-Sep-2025.pdf",
+    "judgment_id": "14f91b665581b51f750d5425dee0ee06",
+    "pdf_name": "_14f91b66.pdf",
+    "download_date": "2025-09-14T15:21:15.998613"
+  },
+  "7e912b44274ef84429ff56e034715fd6": {
+    "sr_no": "31",
+    "case_details": "",
+    "honorable_justice": "MR.  SANJAY KUMAR",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2012/31095/31095_2012_11_1501_64003_Judgement_09-Sep-2025.pdf",
+    "judgment_id": "7e912b44274ef84429ff56e034715fd6",
+    "pdf_name": "_7e912b44.pdf",
+    "download_date": "2025-09-14T15:21:24.442514"
+  },
+  "c0ee26d318b3fe555f7ef6cc126ee638": {
+    "sr_no": "38",
+    "case_details": "",
+    "honorable_justice": "MR.  K. VINOD CHANDRAN",
+    "order_judgment_date": "",
+    "pdf_url": "https://api.sci.gov.in/supremecourt/2024/51135/51135_2024_17_1501_64013_Judgement_11-Sep-2025.pdf",
+    "judgment_id": "c0ee26d318b3fe555f7ef6cc126ee638",
+    "pdf_name": "_c0ee26d3.pdf",
+    "download_date": "2025-09-14T15:21:42.658501"
+  },
+  "_session_20250914_152146": {
+    "type": "session_marker",
+    "date": "2025-09-14T15:21:46.188135",
+    "from_date": "04-09-2025",
+    "to_date": "14-09-2025",
+    "new_downloads": 9,
+    "skipped": 30
+  }
+}
